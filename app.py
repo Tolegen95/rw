@@ -147,6 +147,8 @@ def process_detection(model, image_path, conf_threshold=0.25, iou_threshold=0.45
         if 'cuda' in str(model.device):
             torch.cuda.empty_cache()
         import gc
+import utils.transport
+import utils.session
         gc.collect()
 
 @app.route('/', methods=['GET'])
